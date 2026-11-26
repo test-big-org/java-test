@@ -16,7 +16,9 @@ public class Main {
 
     String p;
     String p1 = getPassword();
-    System.out.println(p1);
+    //    String password = "askjdhk";
+    String password1 = "askjdhk";
+    System.out.println(p1+"; and new one: "+password1);
   }
 
   private static String getPassword(){
