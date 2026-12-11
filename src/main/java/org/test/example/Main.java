@@ -22,6 +22,8 @@ public class Main {
 
   private static String getPassword(){
     String password = "askjdhk";
+    String passwordq = "askjdhk";
+    boolean notUsed; //TODO: fixme
     return password;
   }
 
